@@ -39,7 +39,7 @@ body {
       rgba(255, 250, 248, 0.30),
       rgba(255, 250, 248, 0.30)
     ),
-    url("img/background.png");
+    url("img/background.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
